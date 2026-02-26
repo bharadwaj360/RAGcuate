@@ -1,0 +1,19 @@
+# backend/.gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+
+# RAG / Vector DB
+backend/my_index/
+backend/uploaded_pdfs/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Misc
+.DS_Store
